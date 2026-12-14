@@ -1,38 +1,73 @@
 {
   "app": "coretools",
   "name": "CoreTools",
-  "version": "1.6.0",
-  "date": "2026-11-02",
-  "releaseUrl": "https://github.com/jaychandra1/artifacts/releases/tag/coretools-v1.6.0",
+  "version": "1.6.1",
+  "date": "2026-12-14",
+  "releaseUrl": "https://github.com/jaychandra1/artifacts/releases/tag/coretools-v1.6.1",
   "checksumsUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/SHA256SUMS.txt",
   "assets": [
     {
       "name": "CoreTools-Linux.AppImage",
-      "size": 93964792,
-      "sha256": "540a310a9ac7341a33e1e2ccd4376e96843cc7c439359f29125b75a3f67533d7",
+      "size": 94099960,
+      "sha256": "6e44bee0b59b3dd1ca2bd0c49cc820f337b285d608f5f9a77200a7e801266895",
       "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-Linux.AppImage",
-      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.0/CoreTools-Linux.AppImage"
+      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/CoreTools-Linux.AppImage"
+    },
+    {
+      "name": "CoreTools-Linux.AppImage.sig",
+      "size": 432,
+      "sha256": "d31fcab23ffd463b1a87b4e5525e485092fed1c31eae7ddbd732db4124fe765c",
+      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-Linux.AppImage.sig",
+      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/CoreTools-Linux.AppImage.sig"
     },
     {
       "name": "CoreTools-Windows-Setup.exe",
-      "size": 12630460,
-      "sha256": "08de39245267ff6d25a8c53075a91c10d21b567e7ad60f352621df3cd76a6a40",
+      "size": 12715746,
+      "sha256": "2498e39678334c47f7cced52ea51fd148d06b954854b2cb241fd9f56ee3ca692",
       "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-Windows-Setup.exe",
-      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.0/CoreTools-Windows-Setup.exe"
+      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/CoreTools-Windows-Setup.exe"
+    },
+    {
+      "name": "CoreTools-Windows-Setup.exe.sig",
+      "size": 436,
+      "sha256": "7c49267840c67b2a82a07da2787686d59e7a6c764b4d4d016348c19d6dcfdf05",
+      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-Windows-Setup.exe.sig",
+      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/CoreTools-Windows-Setup.exe.sig"
+    },
+    {
+      "name": "CoreTools-macOS.app.tar.gz",
+      "size": 29018853,
+      "sha256": "a509a75dd2ab6948347a1ac50e6352206df3965a0eae2fb9b9a71fed4c25fbb5",
+      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-macOS.app.tar.gz",
+      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/CoreTools-macOS.app.tar.gz"
+    },
+    {
+      "name": "CoreTools-macOS.app.tar.gz.sig",
+      "size": 440,
+      "sha256": "4ea3acd626b4bdf763e43edf028c059113e92c42b07f6fa7069b66cf0a2cd20e",
+      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-macOS.app.tar.gz.sig",
+      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/CoreTools-macOS.app.tar.gz.sig"
     },
     {
       "name": "CoreTools-macOS.dmg",
-      "size": 28771435,
-      "sha256": "5b0dfd6a9e01133bda2bb132d32c68e9143dd43fd72a710c84b97c9b08df9c5b",
+      "size": 29017375,
+      "sha256": "b0f22e7c29415e0620240786c16aa2b742e6383cdc9947bee92e0c667e8f9738",
       "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-macOS.dmg",
-      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.0/CoreTools-macOS.dmg"
+      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/CoreTools-macOS.dmg"
     },
     {
       "name": "CoreTools-sbom.cdx.json",
-      "size": 878459,
-      "sha256": "971d8223374de3cdbee5087bcdcfbf7f901ea9dce9e75acb44d2859d9a052fd5",
+      "size": 869494,
+      "sha256": "2cd21490109f288d97b196420eeae06b3c6b73b8daf2af830813887e5cb25196",
       "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-sbom.cdx.json",
-      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.0/CoreTools-sbom.cdx.json"
+      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/CoreTools-sbom.cdx.json"
+    },
+    {
+      "name": "updater.json",
+      "size": 4834,
+      "sha256": "d0d32992ca13f82ea981dd9c150669c0f2a1a676e6fa9beb51a20d23881e3507",
+      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/updater.json",
+      "versionedUrl": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/updater.json"
     }
   ]
 }
