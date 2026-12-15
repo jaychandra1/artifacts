@@ -3,6 +3,58 @@
   "name": "CoreTools",
   "versions": [
     {
+      "version": "1.6.2",
+      "date": "2026-12-15",
+      "assets": [
+        {
+          "name": "CoreTools-Linux.AppImage",
+          "size": 94104056,
+          "sha256": "895a7993799fb3ebc1c6fea5e00d1ced54bf9b5e839770500231c34e1bf4cfc7"
+        },
+        {
+          "name": "CoreTools-Linux.AppImage.sig",
+          "size": 432,
+          "sha256": "09a47fc3edfd3fc9e06b9aab1a2952349c987de9404e1268afa0034aca3a3433"
+        },
+        {
+          "name": "CoreTools-Windows-Setup.exe",
+          "size": 12716677,
+          "sha256": "6a99f35559b5385c1a454bb788f7c85bb68abc5dcb555658871f3d68be264a97"
+        },
+        {
+          "name": "CoreTools-Windows-Setup.exe.sig",
+          "size": 436,
+          "sha256": "4f7e6a7453d4d06d90bc2d5002294d2a7b0edc48b1c33f4d118832cf9cdbd4b3"
+        },
+        {
+          "name": "CoreTools-macOS.app.tar.gz",
+          "size": 29019618,
+          "sha256": "ed357a0bac39f78ad5cc2f4dbaa89949b67c30344dbe6f7526240fd925284075"
+        },
+        {
+          "name": "CoreTools-macOS.app.tar.gz.sig",
+          "size": 440,
+          "sha256": "36c880ca06663eb8e2cdb1bf4b8839d432ed96b8e97f82d5103104751d83c79f"
+        },
+        {
+          "name": "CoreTools-macOS.dmg",
+          "size": 29027092,
+          "sha256": "7c1be561d32092344e31ceed8c231e30055f51d34137e00f5ef459decbf61ca1"
+        },
+        {
+          "name": "CoreTools-sbom.cdx.json",
+          "size": 869494,
+          "sha256": "9c7fd60edd3fccc624b9cdbc1c2d2f7d145b78dca5688dd7a3f6bb02c1c25fcd"
+        },
+        {
+          "name": "updater.json",
+          "size": 2960,
+          "sha256": "8c4d2bba0236baaf600d8d7177fef4969f53e88c2e3ca498b68f62f808be57c3"
+        }
+      ],
+      "signed": true
+    },
+    {
       "version": "1.6.1",
       "date": "2026-12-14",
       "assets": [
