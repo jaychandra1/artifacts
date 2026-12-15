@@ -7,5 +7,5 @@ Public release downloads.
 <!-- apps:start -->
 | Application | Latest | Downloads & history |
 | --- | --- | --- |
-| CoreTools | v1.6.2 (2026-12-15) | [coretools/releases](coretools/releases) |
+| CoreTools | v1.6.3 (2026-12-15) | [coretools/releases](coretools/releases) |
 <!-- apps:end -->

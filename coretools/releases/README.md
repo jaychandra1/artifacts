@@ -1,6 +1,6 @@
 # CoreTools releases
 
-Latest: **v1.6.2** — 2026-12-15
+Latest: **v1.6.3** — 2026-12-15
 
 ## Download the latest
 
@@ -8,15 +8,15 @@ These links never change; they always serve the newest version.
 
 | File | Size | SHA-256 |
 | --- | --- | --- |
-| [CoreTools-Linux.AppImage](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-Linux.AppImage) | 89.7 MB | `895a7993799fb3ebc1c6fea5e00d1ced54bf9b5e839770500231c34e1bf4cfc7` |
-| [CoreTools-Linux.AppImage.sig](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-Linux.AppImage.sig) | 432 B | `09a47fc3edfd3fc9e06b9aab1a2952349c987de9404e1268afa0034aca3a3433` |
-| [CoreTools-Windows-Setup.exe](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-Windows-Setup.exe) | 12.1 MB | `6a99f35559b5385c1a454bb788f7c85bb68abc5dcb555658871f3d68be264a97` |
-| [CoreTools-Windows-Setup.exe.sig](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-Windows-Setup.exe.sig) | 436 B | `4f7e6a7453d4d06d90bc2d5002294d2a7b0edc48b1c33f4d118832cf9cdbd4b3` |
-| [CoreTools-macOS.app.tar.gz](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-macOS.app.tar.gz) | 27.7 MB | `ed357a0bac39f78ad5cc2f4dbaa89949b67c30344dbe6f7526240fd925284075` |
-| [CoreTools-macOS.app.tar.gz.sig](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-macOS.app.tar.gz.sig) | 440 B | `36c880ca06663eb8e2cdb1bf4b8839d432ed96b8e97f82d5103104751d83c79f` |
-| [CoreTools-macOS.dmg](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-macOS.dmg) | 27.7 MB | `7c1be561d32092344e31ceed8c231e30055f51d34137e00f5ef459decbf61ca1` |
-| [CoreTools-sbom.cdx.json](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-sbom.cdx.json) | 849 KB | `9c7fd60edd3fccc624b9cdbc1c2d2f7d145b78dca5688dd7a3f6bb02c1c25fcd` |
-| [updater.json](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/updater.json) | 3 KB | `8c4d2bba0236baaf600d8d7177fef4969f53e88c2e3ca498b68f62f808be57c3` |
+| [CoreTools-Linux.AppImage](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-Linux.AppImage) | 89.7 MB | `8a8795f293885c7d5b69f8d72af3e8f0890cefce97dabe7ce7e120c4d5d1020a` |
+| [CoreTools-Linux.AppImage.sig](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-Linux.AppImage.sig) | 432 B | `0ed9020be882a130ad676aaef6e300d6a606fadf3b4cc5635c2f27d48bf75d50` |
+| [CoreTools-Windows-Setup.exe](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-Windows-Setup.exe) | 12.1 MB | `8322b1eb89fec77cb6d8523dc4c6a0e6ab0bb92796f689feba2464108dde1519` |
+| [CoreTools-Windows-Setup.exe.sig](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-Windows-Setup.exe.sig) | 436 B | `431060d869a4c148c119f62003f32b3c1bac12e628478f24419c5fc1848be55a` |
+| [CoreTools-macOS.app.tar.gz](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-macOS.app.tar.gz) | 27.7 MB | `bee5ed8ba396b8cee5f134f187003683bc55c5ee6098928e7643f815dface258` |
+| [CoreTools-macOS.app.tar.gz.sig](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-macOS.app.tar.gz.sig) | 440 B | `47441b1eca355ff6a9677139f0f07bcbdec127a0aaecf34c199425677c871143` |
+| [CoreTools-macOS.dmg](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-macOS.dmg) | 27.7 MB | `decd6b7e40b63b55b56a303e6edff1887d287c5365a07136041e8094d1ca2c65` |
+| [CoreTools-sbom.cdx.json](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/CoreTools-sbom.cdx.json) | 849 KB | `c88a283377fa1ca4c95002022ad4f8d55b452355dac1d6ea8aef1f8dd5f1cb3f` |
+| [updater.json](https://github.com/jaychandra1/artifacts/releases/download/coretools-latest/updater.json) | 3 KB | `26dbd796af081ffd8addc18c2952115ba1a53e49093b03d4ec108462ab93ce66` |
 
 Verify a download against `SHA256SUMS.txt`:
 
@@ -37,6 +37,7 @@ A file that fails this check did not come from the CoreTools release pipeline �
 
 | Version | Date | Downloads |
 | --- | --- | --- |
+| [v1.6.3](https://github.com/jaychandra1/artifacts/releases/tag/coretools-v1.6.3) | 2026-12-15 | [Linux](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.3/CoreTools-Linux.AppImage) · [Windows](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.3/CoreTools-Windows-Setup.exe) · [macOS](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.3/CoreTools-macOS.dmg) · [SBOM](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.3/CoreTools-sbom.cdx.json) · [SHA256SUMS](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.3/SHA256SUMS.txt) · [signature](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.3/SHA256SUMS.txt.sigstore.json) |
 | [v1.6.2](https://github.com/jaychandra1/artifacts/releases/tag/coretools-v1.6.2) | 2026-12-15 | [Linux](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.2/CoreTools-Linux.AppImage) · [Windows](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.2/CoreTools-Windows-Setup.exe) · [macOS](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.2/CoreTools-macOS.dmg) · [SBOM](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.2/CoreTools-sbom.cdx.json) · [SHA256SUMS](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.2/SHA256SUMS.txt) · [signature](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.2/SHA256SUMS.txt.sigstore.json) |
 | [v1.6.1](https://github.com/jaychandra1/artifacts/releases/tag/coretools-v1.6.1) | 2026-12-14 | [Linux](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/CoreTools-Linux.AppImage) · [Windows](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/CoreTools-Windows-Setup.exe) · [macOS](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/CoreTools-macOS.dmg) · [SBOM](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/CoreTools-sbom.cdx.json) · [SHA256SUMS](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/SHA256SUMS.txt) · [signature](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.1/SHA256SUMS.txt.sigstore.json) |
 | [v1.6.0](https://github.com/jaychandra1/artifacts/releases/tag/coretools-v1.6.0) | 2026-11-02 | [Linux](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.0/CoreTools-Linux.AppImage) · [Windows](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.0/CoreTools-Windows-Setup.exe) · [macOS](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.0/CoreTools-macOS.dmg) · [SBOM](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.0/CoreTools-sbom.cdx.json) · [SHA256SUMS](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.0/SHA256SUMS.txt) · [signature](https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.0/SHA256SUMS.txt.sigstore.json) |

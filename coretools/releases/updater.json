@@ -1,23 +1,23 @@
 {
-  "version": "1.6.2",
-  "notes": "### Fixed\n\n- **Premium sign-in works in the desktop app.** 1.6.1 was built without the\n  account server, so Authenticator, Credential-Manager and Codec said\n  \"Premium sign-in isn't available in this build\". This build connects to\n  the CoreTools account server, so you can sign in with your email and\n  unlock Premium.\n- The web app at `/app` can reach the account server (its\n  Content-Security-Policy now allows it).",
-  "pub_date": "2026-12-15T10:21:59Z",
+  "version": "1.6.3",
+  "notes": "### Changed\n\n- **Pay for Premium by scanning a UPI QR code.** Paytm, PhonePe, Google Pay,\n  BHIM or any UPI app fills in the UPI ID, the exact amount and your payment\n  reference from the code, so there's nothing to type. (1.6.2 downloaded\n  before this was added doesn't have it; this version brings it to\n  everyone through the in-app update.)\n\n### Fixed\n\n- Releases no longer fail when Microsoft Store submission isn't set up: the\n  Store step is skipped with a warning and the package stays available for a\n  manual upload.",
+  "pub_date": "2026-12-15T11:39:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdlNGdzBJN3pnY25RaE5zeXNCWGlvSDlPSnd6cExrbHI3TUV0YWNiNG1aQXZjM1R0Y3VKL3FEMlZia2hSK0VrS0lxbHBMZmVsQklhOGpXZ2YwM3BKcXcxejdTNWFHV0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMwMDg5CWZpbGU6Q29yZVRvb2xzXzEuNi4yX3dpbmRvd3MteDg2XzY0LXNldHVwLmV4ZQpXMEpaM2tvOTBKR0NQL2JES0J4Yzd1b2tnSDJLU1RqNWgrdGJnNHVPM2xaejkrRUZHdWlrSkM1OXY5WkNTVkxyWk90eFpxR3BCTkdad3dPbk0xUU5DUT09Cg==",
-      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.2/CoreTools-Windows-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdlNGdzBJN3pnY3AxZm80cDFzdVlKZFFWaHU3QXluOHVTTWQyUmNlWVArRGZPQW1VY2JZNWgyNC9xdXBDN1E1Uy8zMnpRdUVueWNFdU84MlM4aWRTSXFPci9yaCtWM1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM0NzUyCWZpbGU6Q29yZVRvb2xzXzEuNi4zX3dpbmRvd3MteDg2XzY0LXNldHVwLmV4ZQpRajB2OUpWUlZYRlpLMTdheGR1MHhoMVZaMkNSb24za3V0aVpXZzFaeTZKd2RtMHE4NHVCdkVGRnJrSG85OFpDczNVRnZ1cnZXdHdnQlNKZGkxYkVEQT09Cg==",
+      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.3/CoreTools-Windows-Setup.exe"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdlNGdzBJN3pnY2lTa0k3NjF2RCtCcW5iWExGN2JhYnNyVFE3dnZ4ZWxseDdTZFBwblZCOFpla3dLK2VtT0VpZ1g0L3lybktldnFRTVhlazYxVU12cm92aGZOKzAzNEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMwMDg5CWZpbGU6Q29yZVRvb2xzXzEuNi4yX2Rhcndpbi11bml2ZXJzYWwuYXBwLnRhci5negpDV3gvUk42YUpDbk1KU0FHb1VDR0p6VnF0d1JKTVREYjRZd1c4aTRUbml3bmM0b0RBdUhENVZGNTJ6WnBLdWlXaGVCZ2NvUC9USk1vU2lBNGZaWjVEdz09Cg==",
-      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.2/CoreTools-macOS.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdlNGdzBJN3pnY2hmUU5YbmdtbUluVytQcG85K3EwRlFXZXRLdVpXMkFjYWJTSUg0eUR0MFJTYjIvR09Fc3dhZDluNDg5dXZ0QnUzem05SUtPTjJlUDVzamN5eXVHMFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM0NzUxCWZpbGU6Q29yZVRvb2xzXzEuNi4zX2Rhcndpbi11bml2ZXJzYWwuYXBwLnRhci5negpQYndzemllZ3hKSWY3Y1ZjODJ2UTJpTVJFRzkrNmEwM2VwaVRUcU0yem9rSE9EeVRWaEVPVldrbFo4anZIRVZhay9MWllwbHRVNkgxdEEvOTh1WFhEZz09Cg==",
+      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.3/CoreTools-macOS.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdlNGdzBJN3pnY2lTa0k3NjF2RCtCcW5iWExGN2JhYnNyVFE3dnZ4ZWxseDdTZFBwblZCOFpla3dLK2VtT0VpZ1g0L3lybktldnFRTVhlazYxVU12cm92aGZOKzAzNEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMwMDg5CWZpbGU6Q29yZVRvb2xzXzEuNi4yX2Rhcndpbi11bml2ZXJzYWwuYXBwLnRhci5negpDV3gvUk42YUpDbk1KU0FHb1VDR0p6VnF0d1JKTVREYjRZd1c4aTRUbml3bmM0b0RBdUhENVZGNTJ6WnBLdWlXaGVCZ2NvUC9USk1vU2lBNGZaWjVEdz09Cg==",
-      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.2/CoreTools-macOS.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdlNGdzBJN3pnY2hmUU5YbmdtbUluVytQcG85K3EwRlFXZXRLdVpXMkFjYWJTSUg0eUR0MFJTYjIvR09Fc3dhZDluNDg5dXZ0QnUzem05SUtPTjJlUDVzamN5eXVHMFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM0NzUxCWZpbGU6Q29yZVRvb2xzXzEuNi4zX2Rhcndpbi11bml2ZXJzYWwuYXBwLnRhci5negpQYndzemllZ3hKSWY3Y1ZjODJ2UTJpTVJFRzkrNmEwM2VwaVRUcU0yem9rSE9EeVRWaEVPVldrbFo4anZIRVZhay9MWllwbHRVNkgxdEEvOTh1WFhEZz09Cg==",
+      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.3/CoreTools-macOS.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdlNGdzBJN3pnY3BFNlZobUUyVURuTEs3dSs5ZTcwZll3S3pnQVl5WC9MR0xVcm5rS21Qd1FmQ0o3TUN5azVkZ1REWGwxd1VtQ09FV3pjam9zK3ZoM2paODJlK0xVd1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzMwMDg5CWZpbGU6Q29yZVRvb2xzXzEuNi4yX2xpbnV4LXg4Nl82NC5BcHBJbWFnZQp0Z1oxd2djZ2dxTms3ZmpaTWhVVWlhbEVVYWlYU2xIMXR0bXhnOWlFZ2EzVEpwdzJpRGxHc09vVnVlb2ZEaUZmQmxSRnB2dW9iWlgvYkkxVThYcmFBQT09Cg==",
-      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.2/CoreTools-Linux.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdlNGdzBJN3pnY29XbjJaYkNTV0xtTFp6Ulh0bTRidFJ0UDgyYUlDenNySUFaU0xlM3padngyOEFKdDB5NVNjeVhhZlpxbncxbkRrd05UTVFxNXFGUGpDalBTdCtoS2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM0NzUyCWZpbGU6Q29yZVRvb2xzXzEuNi4zX2xpbnV4LXg4Nl82NC5BcHBJbWFnZQphc1dyd3IxaVRsaGViVFU1LzlGSkdzR09EUXZpT0VmcFJkZU1veUcwb2Z6cFRoQVI1RFhvOXRKZ0JzdVBrbm5EYnlId1luK1UxSk9WMCtnZkh5d1NCUT09Cg==",
+      "url": "https://github.com/jaychandra1/artifacts/releases/download/coretools-v1.6.3/CoreTools-Linux.AppImage"
     }
   }
 }
